@@ -1,0 +1,28 @@
+# Fichiers système / iCloud
+.DS_Store
+*.icloud
+# Compilation
+build/
+cmake-build-*/
+*.o
+*.out
+*.exe
+*.class
+# LaTeX
+*.aux
+*.log
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.toc
+# Python
+venv/
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+# Secrets
+.env
+.env.*
+!.env.example
+# Dataset trop gros pour GitHub (127 Mo) : à retélécharger
+household_power_consumption.txt
